@@ -33,14 +33,14 @@ export default function Page() {
         </div>
       </header>
 
-      <main className="relative flex-1 flex items-center justify-center px-4 sm:px-6 lg:px-8 py-12">
+      <main className="relative flex-1 flex items-center justify-center px-4 sm:px-6 lg:px-8 py-6 sm:py-12">
         <div className="enterprise-grid-bg absolute inset-0 pointer-events-none" />
-        <div className="relative w-full max-w-6xl grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
-          <section className="lg:col-span-6 space-y-6 text-center lg:text-left">
+        <div className="relative w-full max-w-6xl grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center">
+          <section className="lg:col-span-6 space-y-4 sm:space-y-6 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-500/25 text-emerald-700 dark:text-emerald-300 text-xs font-bold uppercase tracking-wider">
               Verified Campus Access
             </div>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-[-0.035em] leading-[1.05] text-foreground">
+            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-[-0.035em] leading-[1.06] text-foreground">
               Welcome back to
               <span className="block text-muted-foreground mt-1">
                 your recovery hub.

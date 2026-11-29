@@ -80,12 +80,12 @@ export function AiAssistant() {
   };
 
   return (
-    <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-3">
+    <div className="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-50 flex flex-col items-end gap-3">
       {/* Chat Panel */}
       {open && (
         <section
           aria-label="FindIt AI Assistant"
-          className="modal-pop surface-card w-[calc(100vw-2.5rem)] sm:w-[400px] h-[520px] max-h-[78vh] rounded-3xl shadow-2xl flex flex-col overflow-hidden"
+          className="modal-pop surface-card w-[calc(100vw-2rem)] sm:w-[400px] h-[72dvh] sm:h-[520px] max-h-[82dvh] rounded-3xl shadow-2xl flex flex-col overflow-hidden"
         >
           {/* Header */}
           <div className="px-5 py-4 border-b border-border flex items-center justify-between gap-3 bg-card">

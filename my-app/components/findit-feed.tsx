@@ -245,18 +245,18 @@ export function FindItFeed({ userName }: { userName?: string }) {
               Welcome{userName ? `, ${userName}` : ""}. Search verified campus reports in real time or log a found item in seconds.
             </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-3.5">
+            <div className="mt-8 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
               <button
                 type="button"
                 onClick={() => setReportOpen(true)}
-                className="touch-press bg-primary text-primary-foreground hover:bg-primary/90 min-h-[54px] px-7 rounded-2xl text-base sm:text-lg font-bold inline-flex items-center gap-2.5 shadow-md"
+                className="touch-press bg-primary text-primary-foreground hover:bg-primary/90 w-full sm:w-auto min-h-[52px] px-7 rounded-2xl text-base sm:text-lg font-bold inline-flex items-center justify-center gap-2.5 shadow-md"
               >
                 <Plus className="w-5 h-5" />
                 File a New Report
               </button>
               <a
                 href="#feed-section"
-                className="touch-press surface-card hover:bg-secondary min-h-[54px] px-7 rounded-2xl text-base sm:text-lg font-bold inline-flex items-center gap-2"
+                className="touch-press surface-card hover:bg-secondary w-full sm:w-auto min-h-[52px] px-7 rounded-2xl text-base sm:text-lg font-bold inline-flex items-center justify-center gap-2"
               >
                 Browse Live Feed
                 <ArrowDown className="w-5 h-5" />
@@ -366,7 +366,7 @@ export function FindItFeed({ userName }: { userName?: string }) {
           </div>
 
           <div className="mt-4 pt-4 border-t border-border flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="inline-flex flex-wrap items-center gap-1.5 p-1.5 rounded-2xl bg-secondary">
+            <div className="grid grid-cols-2 sm:inline-flex items-center gap-1.5 p-1.5 rounded-2xl bg-secondary w-full sm:w-auto">
               {(
                 [
                   { id: "all", label: `All (${counts.all})` },
@@ -545,8 +545,8 @@ export function FindItFeed({ userName }: { userName?: string }) {
             className="fixed inset-0 bg-slate-950/60 backdrop-blur-sm"
             onClick={() => setReportOpen(false)}
           />
-          <div className="min-h-full flex items-center justify-center p-4">
-            <div className="modal-pop surface-card relative w-full max-w-2xl rounded-3xl p-6 sm:p-8 shadow-2xl">
+          <div className="min-h-full flex items-center justify-center p-3 sm:p-4">
+            <div className="modal-pop surface-card relative w-full max-w-2xl max-h-[90dvh] overflow-y-auto rounded-3xl p-5 sm:p-8 shadow-2xl">
               <div className="flex items-start justify-between gap-4 mb-6">
                 <div>
                   <h2
@@ -766,8 +766,8 @@ export function FindItFeed({ userName }: { userName?: string }) {
             className="fixed inset-0 bg-slate-950/60 backdrop-blur-sm"
             onClick={() => setDetailItem(null)}
           />
-          <div className="min-h-full flex items-center justify-center p-4">
-            <div className="modal-pop surface-card relative w-full max-w-lg rounded-3xl p-6 sm:p-8 shadow-2xl">
+          <div className="min-h-full flex items-center justify-center p-3 sm:p-4">
+            <div className="modal-pop surface-card relative w-full max-w-lg max-h-[90dvh] overflow-y-auto rounded-3xl p-5 sm:p-8 shadow-2xl">
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <span
@@ -855,7 +855,7 @@ export function FindItFeed({ userName }: { userName?: string }) {
 
       {/* Non-blocking Enterprise Toast */}
       {toast && (
-        <div className="fixed bottom-5 right-5 z-[60] max-w-sm w-full px-4 sm:px-0">
+        <div className="fixed bottom-20 sm:bottom-5 left-4 right-4 sm:left-auto sm:right-5 z-[60] sm:max-w-sm sm:w-full">
           <div className="modal-pop surface-card rounded-2xl px-4 py-3.5 shadow-xl flex items-center gap-3 text-sm font-semibold text-foreground">
             <span
               className={`w-2.5 h-2.5 rounded-full shrink-0 ${
