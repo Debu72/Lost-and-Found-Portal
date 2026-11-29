@@ -6,7 +6,11 @@ interface ChatMessage {
   content: string;
 }
 
-const GEMINI_MODELS = ["gemini-2.5-flash", "gemini-2.0-flash"] as const;
+const GEMINI_MODELS = [
+  "gemini-3.8-flash",
+  "gemini-3.6-flash",
+  "gemini-3.5-flash-lite",
+] as const;
 
 export async function POST(req: Request) {
   const apiKey = process.env.GEMINI_API_KEY;
@@ -96,7 +100,7 @@ export async function POST(req: Request) {
 
       if (!response.ok) {
         lastError = data?.error?.message || `Gemini API error (${response.status})`;
-        if (response.status === 404) continue;
+        if ([404, 429, 500, 503].includes(response.status)) continue;
         return NextResponse.json({ error: lastError }, { status: response.status });
       }
 
